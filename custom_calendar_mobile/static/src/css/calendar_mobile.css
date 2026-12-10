@@ -1,0 +1,16 @@
+@media (max-width: 768px) {
+    .o_calendar_widget .o_event_html_container {
+        white-space: normal;
+    }
+
+    .o_calendar_widget .o_calendar_mobile_preview_html {
+        max-height: 2.4em;
+        overflow: hidden;
+        font-size: 0.75rem;
+        line-height: 1.2;
+    }
+
+    .o_calendar_widget .o_calendar_mobile_preview_html * {
+        max-width: 100%;
+    }
+}

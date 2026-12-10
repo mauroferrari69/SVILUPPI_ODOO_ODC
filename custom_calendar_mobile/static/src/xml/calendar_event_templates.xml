@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="custom_calendar_mobile.CalendarEventPreview"
+       t-inherit="web.CalendarCommonRenderer.event"
+       t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('o_event_title')]" position="attributes">
+            <attribute name="class" add="o_event_html_container" separator=" "/>
+        </xpath>
+        <xpath expr="//div[hasclass('o_event_title')]" position="inside">
+            <div t-if="preview_html"
+                 class="o_calendar_mobile_preview_html"
+                 t-out="preview_html"/>
+        </xpath>
+    </t>
+</templates>
